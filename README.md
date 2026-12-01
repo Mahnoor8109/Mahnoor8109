@@ -21,7 +21,6 @@ Interested in software development, cybersecurity, artificial intelligence and c
 
 ## Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahnoorfatima)
 [![Instragram](https://img.shields.io/badge/Instragram-0A66C2?style=for-the-badge&logo=instragram&logoColor=white)](https://instagram.com/suchanorae)
 
 ## Skills
