@@ -6,16 +6,18 @@ Interested in software development, cybersecurity, artificial intelligence and c
 
 ## About Me
 
-- Currently working on:
-    - **StudyBuddy
+- **Currently working on:**
+    - StudyBuddy
     - AudioSight
     - bpVerse
-    - sideBYsite**
-- I'm currently learning:
-    - **Cyber Security
+    - sideBYsite
+      
+- **I'm currently learning:**
+    - Cyber Security
     - Machine Learning
-    - Software Development**
-- How to reach me: **mahnoorfatima8109@gmail.com**
+    - Software Development
+      
+- **How to reach me:** mahnoorfatima8109@gmail.com
 
 ## Connect with me
 
