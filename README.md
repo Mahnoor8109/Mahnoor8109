@@ -6,6 +6,8 @@ Interested in software development, cybersecurity, artificial intelligence and c
 
 ## About Me
 
+- **ICS Student at Army Public Degree College**
+
 - **Currently working on:**
     - StudyBuddy
     - AudioSight
